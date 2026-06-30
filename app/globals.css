@@ -1,26 +1,142 @@
 @import "tailwindcss";
 
+/* ----------------------------------------------------------------------------
+   Total Pain Solution — design tokens (Tailwind v4 CSS-first @theme)
+   Calm, trustworthy clinical palette: a cerulean clinical blue + deep ink +
+   a warm sand accent for human warmth.
+---------------------------------------------------------------------------- */
+@theme {
+  /* Brand — clinical cerulean blue (anchor 600 = #126ca9) */
+  --color-brand-50: #eff6fc;
+  --color-brand-100: #d9eaf8;
+  --color-brand-200: #b4d6ef;
+  --color-brand-300: #83bae2;
+  --color-brand-400: #4b97cf;
+  --color-brand-500: #2179ba;
+  --color-brand-600: #126ca9;
+  --color-brand-700: #10568a;
+  --color-brand-800: #134a72;
+  --color-brand-900: #153f60;
+
+  /* Ink — cool slate for text/surfaces (mid steps darkened to keep text >= 4.5:1) */
+  --color-ink-50: #f5f7f9;
+  --color-ink-100: #eaeef3;
+  --color-ink-200: #d5dbe4;
+  --color-ink-300: #aab3c2;
+  --color-ink-400: #6f7a8d;
+  --color-ink-500: #586273;
+  --color-ink-600: #454e5e;
+  --color-ink-700: #374050;
+  --color-ink-800: #28303d;
+  --color-ink-900: #181d27;
+  --color-ink-950: #0f131a;
+
+  /* Warm sand accent — used sparingly for human warmth (ratings, small highlights) */
+  --color-sand-100: #fbf3ea;
+  --color-sand-200: #f4e2cd;
+  --color-sand-400: #d99a52;
+  --color-sand-500: #c47e34;
+
+  --font-sans: var(--font-hanken), var(--font-noto-thai), ui-sans-serif, system-ui, sans-serif;
+  --font-thai: var(--font-noto-thai), var(--font-hanken), sans-serif;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.75rem;
+
+  --shadow-soft: 0 1px 2px rgb(24 29 39 / 0.04), 0 8px 24px -10px rgb(24 29 39 / 0.10);
+  --shadow-lift: 0 2px 4px rgb(24 29 39 / 0.05), 0 20px 44px -16px rgb(18 108 169 / 0.22);
+
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-fade-in: fade-in 0.5s ease both;
+  --animate-rise: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ----------------------------------------------------------------------------
+   Base
+---------------------------------------------------------------------------- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fbfcfe;
+  --surface: #ffffff;
+  --foreground: var(--color-ink-900);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  border-color: var(--color-ink-200);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:lang(th),
+.font-thai {
+  font-family: var(--font-thai);
+  line-height: 1.7;
+}
+
+::selection {
+  background: var(--color-brand-200);
+  color: var(--color-brand-900);
+}
+
+/* Accessible, on-brand focus ring */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-brand-600);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Quiet, modern scrollbar */
+::-webkit-scrollbar { width: 11px; height: 11px; }
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-200);
+  border: 3px solid var(--background);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-ink-300); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ----------------------------------------------------------------------------
+   Small reusable helpers (kept tiny; everything else is utility-first)
+   (text-balance / text-pretty are built into Tailwind v4.)
+---------------------------------------------------------------------------- */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(18 108 169 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(18 108 169 / 0.045) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+.bg-radial-brand {
+  background:
+    radial-gradient(58% 52% at 82% 0%, rgb(33 121 186 / 0.13), transparent 60%),
+    radial-gradient(48% 50% at 0% 28%, rgb(18 108 169 / 0.09), transparent 55%);
 }

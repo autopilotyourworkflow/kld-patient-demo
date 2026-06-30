@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Total Pain Solution — patient experience concept
 
-## Getting Started
+A small, polished **Next.js + TypeScript + Tailwind** concept for a spine & orthopedic
+clinic's patient product: book a consultation, then track recovery. Designed & built by
+**Chanon (Beam) Poovaviranon** as an independent concept — **not** an official KLD site and
+not affiliated with KLD; all doctor/patient details are fictional samples.
 
-First, run the development server:
+## What's inside
+- **Landing** (`/`) — "Total Pain Solution" hero, what-we-treat, 3-step flow, services,
+  doctors, patient stories, FAQ.
+- **Booking** (`/book`) — a 5-step wizard: symptom → doctor → date/time → details → confirm,
+  with validation, smooth step transitions, and a confirmation screen. Deep-links supported
+  (`/book?area=lower-back`, `/book?doctor=thanin`).
+- **Patient dashboard** (`/dashboard`) — recovery snapshot, a hand-built SVG pain-trend chart,
+  an interactive recovery checklist, the next appointment, and visit history.
+- **Bilingual TH/EN** — a live language toggle on every screen (Thai default), Noto Sans Thai
+  typography, persisted to `localStorage`.
 
+## Stack
+- **Next.js 16** (App Router) · **React 19** · **TypeScript** (strict)
+- **Tailwind CSS v4** (CSS-first `@theme` tokens) · **Motion** (animations) · **lucide-react** (icons)
+- Ships as a **static export** (`output: "export"`) → deploys anywhere static, incl. **Cloudflare Pages**.
+
+## Run locally
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
+npm run build        # static export to ./out
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploy
+See **[DEPLOY.md](./DEPLOY.md)** — deploys to Cloudflare Pages (on a custom subdomain) in a few minutes.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
+```
+app/                 routes: / , /book , /dashboard  (+ layout, globals.css)
+components/
+  ui/                design-system primitives (Button, Card, Badge, Avatar, Reveal, ...)
+  site/              header, footer, logo, language toggle, concept banner
+  landing/           hero + landing sections
+  booking/           the booking wizard + step indicator
+  dashboard/         dashboard, pain chart, recovery plan
+lib/                 i18n (TH/EN), mock data, utils
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+— Concept demo · autopilotyourworkflow.com
