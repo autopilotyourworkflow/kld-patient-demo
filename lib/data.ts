@@ -1,5 +1,5 @@
 /**
- * Mock data for the Total Pain Solution patient concept.
+ * Mock data for the Spine & Joint Clinic patient concept.
  * Doctors are fictional (no real-person likenesses) — this is an unofficial concept demo.
  */
 

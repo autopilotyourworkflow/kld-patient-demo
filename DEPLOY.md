@@ -37,7 +37,7 @@ Best if you also want a **public GitHub repo** to link in your CV/LinkedIn (tick
 
 **B1. Push to GitHub**
 ```bash
-git add -A && git commit -m "Total Pain Solution patient concept"
+git add -A && git commit -m "Spine & Joint Clinic patient concept"
 gh repo create kld-patient-demo --public --source=. --push
 # (or create the repo on github.com and: git remote add origin <url> && git push -u origin main)
 ```
@@ -60,9 +60,9 @@ Every `git push` now redeploys automatically.
 ---
 
 ## Suggested subdomain
-`tps.<yourdomain>` (Total Pain Solution) or `kld-demo.<yourdomain>`. Put this final URL in the
+`clinic.<yourdomain>`. Put this final URL in the
 resume/cover letter/email as the live portfolio link.
 
 ## Sanity check before sharing
 - Visit `/`, `/book`, `/dashboard` — all should load and the **TH/EN toggle** should switch text.
-- The thin top banner + footer both say **"concept demo, not an official KLD site"** — keep them; they keep the artifact honest.
+- The thin top banner + footer both say **"concept demo, the clinic and all details are fictional"** — keep them; they keep the artifact honest.

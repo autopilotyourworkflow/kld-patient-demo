@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { BookingView } from "@/components/booking/BookingView";
 
 export const metadata: Metadata = {
-  title: "Book a consultation — Total Pain Solution",
+  title: "Book a consultation · Spine & Joint Clinic",
   description: "Book a spine & joint specialist consultation in about two minutes.",
 };
 

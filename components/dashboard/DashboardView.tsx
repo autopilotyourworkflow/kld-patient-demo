@@ -117,7 +117,7 @@ export function DashboardView() {
                 </span>
                 <span className="flex items-center gap-2">
                   <MapPin className="size-4 text-brand-200" />
-                  {t("KLD ทองหล่อ ชั้น 1", "KLD Thonglor, 1st floor")}
+                  {t("คลินิก ชั้น 1", "Clinic, 1st floor")}
                 </span>
               </div>
               <div className="mt-5 flex gap-2">

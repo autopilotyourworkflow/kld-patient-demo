@@ -1,12 +1,11 @@
-# Total Pain Solution — patient experience concept
+# Spine & Joint Clinic: patient experience concept
 
 A small, polished **Next.js + TypeScript + Tailwind** concept for a spine & orthopedic
 clinic's patient product: book a consultation, then track recovery. Designed & built by
-**Chanon (Beam) Poovaviranon** as an independent concept — **not** an official KLD site and
-not affiliated with KLD; all doctor/patient details are fictional samples.
+**Chanon (Beam) Poovaviranon** as an independent concept. The clinic and all doctor/patient details are fictional samples.
 
 ## What's inside
-- **Landing** (`/`) — "Total Pain Solution" hero, what-we-treat, 3-step flow, services,
+- **Landing** (`/`) — "Spine & Joint Clinic" hero, what-we-treat, 3-step flow, services,
   doctors, patient stories, FAQ.
 - **Booking** (`/book`) — a 5-step wizard: symptom → doctor → date/time → details → confirm,
   with validation, smooth step transitions, and a confirmation screen. Deep-links supported

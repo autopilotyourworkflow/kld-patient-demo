@@ -11,8 +11,8 @@ export function ConceptBanner() {
         <Sparkles className="size-3.5 shrink-0 text-brand-300" />
         <span className="text-ink-100">
           {t(
-            "ตัวอย่างแนวคิด (concept) โดย Chanon (Beam) — ไม่ใช่เว็บไซต์ทางการของ KLD",
-            "Concept demo by Chanon (Beam) — an unofficial design concept, not the official KLD site",
+            "ตัวอย่างแนวคิด (concept) โดย Chanon (Beam) · คลินิกและข้อมูลทั้งหมดเป็นตัวอย่างสมมติ",
+            "Concept demo by Chanon (Beam). The clinic and all details are fictional.",
           )}
         </span>
       </div>

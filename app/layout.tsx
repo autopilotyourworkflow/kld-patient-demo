@@ -21,10 +21,10 @@ const notoThai = Noto_Sans_Thai({
 });
 
 export const metadata: Metadata = {
-  title: "Total Pain Solution — KLD Spine & Joint Care (concept demo)",
+  title: "Spine & Joint Clinic: patient app (concept demo)",
   description:
     "A patient-experience concept for an endoscopic spine & orthopedic clinic: book a consultation, track recovery, and manage care. Designed & built by Chanon (Beam) Poovaviranon.",
-  applicationName: "Total Pain Solution",
+  applicationName: "Spine & Joint Clinic",
   authors: [{ name: "Chanon Poovaviranon" }],
 };
 

@@ -116,7 +116,7 @@ export function Hero() {
                 <Clock className="size-4 text-brand-600" />
                 {t("พฤหัส 10:30", "Thu 10:30")}
               </span>
-              <span className="text-ink-400">{t("ทองหล่อ", "Thonglor")}</span>
+              <span className="text-ink-400">{t("กรุงเทพฯ", "Bangkok")}</span>
             </div>
           </motion.div>
 

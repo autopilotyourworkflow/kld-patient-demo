@@ -63,7 +63,7 @@ export function Footer() {
             <ul className="flex flex-col gap-3 text-sm text-ink-500">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-brand-600" />
-                <span>{t("ทองหล่อ กรุงเทพฯ", "Thonglor, Bangkok")}</span>
+                <span>{t("กรุงเทพฯ", "Bangkok")}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="size-4 shrink-0 text-brand-600" />
@@ -80,8 +80,8 @@ export function Footer() {
         {/* Honest concept disclaimer */}
         <div className="mt-12 rounded-2xl border border-dashed border-ink-200 bg-ink-50 p-4 text-center text-xs leading-relaxed text-ink-500">
           {t(
-            "ตัวอย่างแนวคิด (concept demo) ที่ออกแบบและพัฒนาโดย Chanon (Beam) Poovaviranon — ไม่ใช่เว็บไซต์ทางการของ KLD และไม่มีความเกี่ยวข้องอย่างเป็นทางการ ข้อมูลแพทย์/ผู้ป่วยทั้งหมดเป็นตัวอย่างสมมติ",
-            "An independent concept demo designed & built by Chanon (Beam) Poovaviranon — not an official KLD website and not affiliated. All doctor/patient details are fictional samples.",
+            "ตัวอย่างแนวคิด (concept demo) ที่ออกแบบและพัฒนาโดย Chanon (Beam) Poovaviranon คลินิก ข้อมูลแพทย์และผู้ป่วยทั้งหมดเป็นตัวอย่างสมมติ",
+            "A concept demo designed & built by Chanon (Beam) Poovaviranon. The clinic, doctors and patients are all fictional samples.",
           )}{" "}
           <a
             href="https://autopilotyourworkflow.com/work"
